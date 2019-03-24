@@ -8,3 +8,8 @@ Pong to kra w której użytkownik za pomocą wirualnej paletki obija piłeczkę 
  
 ## Zasady gry
 Zadaniem użytkownika będzie odbić piłeczkę określoną liczbę razy bez upuszczenia. Ilość odbić zależna będzie od poziomu trudności (wiek użytkownika).
+
+## Alternatywne propozycje:
+* https://github.com/fatiherikli/flappybird
+* https://github.com/klomontes/js-mastermind
+* https://github.com/msakuta/LightMaze
