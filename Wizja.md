@@ -1,16 +1,14 @@
 # Wstęp
-Celem projektu jest stworzenie gry przeglądarkowej będącej komponentem platformy do gier infun. Stworzona gra będzie reimplementacją jednej z pierwszych gier komputerowych - pong w wersji na urządzenia mobilne.
+Celem projektu jest stworzenie mobilnej gry przeglądarkowej będącej komponentem platformy do gier infun.
 
-![](https://upload.wikimedia.org/wikipedia/commons/f/f8/Pong.png)
+# Opis gry
+Rozwijaną grą będzie CyberOrb (https://github.com/EnclaveGames/Cyber-Orb). Gra ta polega na przeprowadzeniu kulki do dziurki omijając przy tym przeszkody. Ruch kulką sterowany jest za pomocą wbudowanych w smartfon czujników (akcelerometr, żyroskop).
 
-# SmartPong
-Pong to kra w której użytkownik za pomocą wirualnej paletki obija piłeczkę nie pozwalając aby spadła. W aplikacji SmartPong kontrola nad paletką odbywać się będzie nie za pomocą klawiatury lub myszki, ale za z użyciem wbudowanych w smartfon czujników, (akcelerometru lub kamerki), tak aby urozmaicić użytkownikowi rozgrywkę.
- 
-## Zasady gry
-Zadaniem użytkownika będzie odbić piłeczkę określoną liczbę razy bez upuszczenia. Ilość odbić zależna będzie od poziomu trudności (wiek użytkownika).
+## Cel gry
+Gra składa się z 5 poziomów. Celem gracza jest przejście wszystkich poziomów w określonym czasie (60 sekund). Gracz punktowany bedzie na podstawie ukończonych przez niego poziomów, jak również na podstawie czasu ukończenia wyzwania.
 
-## Alternatywne propozycje:
-* https://github.com/fatiherikli/flappybird
-* https://github.com/klomontes/js-mastermind
-* https://github.com/msakuta/LightMaze
-* https://github.com/EnclaveGames/Cyber-Orb
+## Poziomy trudności
+Gra będzie samoistnie dostosywała poziom trudności na podstawie wieku gracza. Starsi gracze będą posiadali zwiększone przyspieszenie piłeczki, przez co będzie im trudniej trafić do celu.
+
+# Utrzymywana gra z poprzedniej wersji platformy
+Gra którą wybrałem to arkanoid, zdecydowałem się dodać do niej obsługę akcelerometru.
