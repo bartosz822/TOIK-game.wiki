@@ -5,4 +5,4 @@ Dodanie brakujących plików do serwera.
 Zmiana sterowania na sterowanie ruchem.
 
 ## Zmiany w grafice:
-Usunięcie przycisków.
+Brak.
