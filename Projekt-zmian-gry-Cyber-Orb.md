@@ -1,6 +1,7 @@
 # Najważniejsze dane
 * _nazwa gry:_ **Cyber Orb**
 * _licencja:_ **Creative Commons Attribution-NonCommercial 4.0 International Public License**
+* _zależności_: **gra wymaga do działania kilku plików grafucznych i biblioteki phaser.js w sumie mniej niż 1MB**
 * _rodzaj:_ **przejście labiryntu**
 * _sterowanie:_ **ruchem, poprzez żyroskop i akcelerometr**
 
@@ -14,5 +15,5 @@ Gracz ma do przejścia 5 poziomów. za każdy pozion może otrzymać 0.15 pkt. P
 Aktualnie gra posiada 5 pozionów. Dodane zostanie kilka alternatywnych zestawów poziomów, tak aby można było w grę zagrać kilka razy.
 
 ## Planowane zmiany w grafice
-Zmiana tła na białe.
+Zmiana tła na białe. Zmiana komunikatu o wygranej. Zmiana instrukcji.
 
